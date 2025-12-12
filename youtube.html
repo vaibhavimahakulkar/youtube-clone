@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youtube.com-clone</title>
+    <style>
+        p{
+            margin-top: 0px;
+            margin-bottom: 0px;
+            font-family: 'Roboto', sans-serif;
+            
+        }
+        .video-grid{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            column-gap: 16px;
+            row-gap: 40px;
+        }
+        .thumbnail {
+            width: 100%;
+            display: block;
+        }
+        .video-info{
+            display: grid;
+            grid-template-columns: 30px 1fr;
+        }
+
+        .profile-pic{
+            margin-top: 10px;
+            border-radius: 50px;
+            width: 30px;
+        }
+        .profile-pic-block,
+        .video-info-block{
+            vertical-align: top;
+        }
+        .video-title{
+            font-size: 14px;
+            font-weight: 500;
+            margin-left: 10px;
+            margin-top: 10px;
+            line-height: 20px;;
+        }
+        .channel-name{
+            margin-left: 10px;
+            margin-top: 10px;
+            font-size: 12px;
+            color: rgb(96, 96, 96);
+
+        }
+        .channel-stats{
+            margin-left: 10px;
+            margin-top: 4px;
+            font-size: 12px;
+            color: rgb(96, 96, 96);
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="video-grid">
+    <div class="video-preview">
+    <div>
+        <img class="thumbnail" src="thumbnails/thumbnail-1.webp">
+    </div>
+    <div class="video-info">
+        <div class="profile-pic-block">
+            <img class="profile-pic" src="channels/channel-1.jpeg">
+        </div>
+        <div class="video-info-block">
+            <p class="video-title">
+                Talking Tech and AI with Google CEO Sundar Pichai
+            </p>
+            <p class="channel-name">
+                Marques Brownlee
+            </p>
+            <p class="channel-stats">
+                3.4M views &#183; 6 months ago
+            </p>
+        </div>
+    </div>
+    </div>
+
+    <div class="video-preview">
+    <div>
+        <img class="thumbnail" src="thumbnails/thumbnail-2.webp">
+    </div>
+    <div class="video-info">
+        <div class="profile-pic-block">
+            <img class="profile-pic" src="channels/channel-2.jpeg">
+        </div>
+        <div class="video-info-block">
+            <p class="video-title">
+                Try Not To Laugh Challenge #9
+            </p>
+            <p class="channel-name">
+                Markiplier
+            </p>
+            <p class="channel-stats">
+                19M views &#183; 4 years ago
+            </p>
+        </div>
+    </div>
+    </div>
+
+    <div class="video-preview">
+    <div>
+        <img class="thumbnail" src="thumbnails/thumbnail-3.webp">
+    </div>
+    <div class="video-info">
+        <div class="profile-pic-block">
+            <img class="profile-pic" src="channels/channel-3.jpeg">
+        </div>
+        <div class="video-info-block">
+            <p class="video-title">
+                Crazy Tik Toks Taken Moments Before Disaster
+            </p>
+            <p class="channel-name">
+                SSSniperWolf
+            </p>
+            <p class="channel-stats">
+                12M views &#183; 1 year ago
+            </p>
+        </div>
+    </div>
+    </div>
+
+    <div class="video-preview">
+    <div>
+        <img class="thumbnail" src="thumbnails/thumbnail-4.webp">
+    </div>
+    <div class="video-info">
+        <div class="profile-pic-block">
+            <img class="profile-pic" src="channels/channel-4.jpeg">
+        </div>
+        <div class="video-info-block">
+            <p class="video-title">
+                The Simplest Math Problem No One Can Solve - Collatz Conjecture
+            </p>
+            <p class="channel-name">
+                Veritasium
+            </p>
+            <p class="channel-stats">
+                18M views &#183; 4 months ago
+            </p>
+        </div>
+    </div>
+    </div>
+
+    <div class="video-preview">
+    <div>
+        <img class="thumbnail" src="thumbnails/thumbnail-5.webp">
+    </div>
+    <div class="video-info">
+        <div class="profile-pic-block">
+            <img class="profile-pic" src="channels/channel-5.jpeg">
+        </div>
+        <div class="video-info-block">
+            <p class="video-title">
+                Kadane's Algorithm to Maximum Sum Subarray Problem
+            </p>
+            <p class="channel-name">
+                CS Dojo
+            </p>
+            <p class="channel-stats">
+                519k views &#183; 5 years ago
+            </p>
+        </div>
+    </div>
+    </div>
+
+    <div class="video-preview">
+    <div>
+        <img class="thumbnail" src="thumbnails/thumbnail-6.webp">
+    </div>
+    <div class="video-info">
+        <div class="profile-pic-block">
+            <img class="profile-pic" src="channels/channel-6.jpeg">
+        </div>
+        <div class="video-info-block">
+            <p class="video-title">
+                Anything You Can Fit In The Circle I'll Pay For
+            </p>
+            <p class="channel-name">
+                MrBeast
+            </p>
+            <p class="channel-stats">
+                141M views &#183; 1 year ago
+            </p>
+        </div>
+    </div>
+    </div>
+
+    <div class="video-preview">
+    <div>
+        <img class="thumbnail" src="thumbnails/thumbnail-7.webp">
+    </div>
+    <div class="video-info">
+        <div class="profile-pic-block">
+            <img class="profile-pic" src="channels/channel-7.jpeg">
+        </div>
+        <div class="video-info-block">
+            <p class="video-title">
+                Why Planes Don't Fly Over Tibet
+            </p>
+            <p class="channel-name">
+                RealLifeLore
+            </p>
+            <p class="channel-stats">
+                6.6M views &#183; 1 year ago
+            </p>
+        </div>
+    </div>
+    </div>
+
+    <div class="video-preview">
+    <div>
+        <img class="thumbnail" src="thumbnails/thumbnail-8.webp">
+    </div>
+    <div class="video-info">
+        <div class="profile-pic-block">
+            <img class="profile-pic" src="channels/channel-8.jpeg">
+        </div>
+        <div class="video-info-block">
+            <p class="video-title">
+                Inside The World's Biggest Passenger Plane
+            </p>
+            <p class="channel-name">
+                Tech Vision
+            </p>
+            <p class="channel-stats">
+                3.7M views &#183; 10 months ago
+            </p>
+        </div>
+    </div>
+    </div>
+
+    <div class="video-preview">
+    <div>
+        <img class="thumbnail" src="thumbnails/thumbnail-9.webp">
+    </div>
+    <div class="video-info">
+        <div class="profile-pic-block">
+            <img class="profile-pic" src="channels/channel-9.jpeg">
+        </div>
+        <div class="video-info-block">
+            <p class="video-title">
+                The Secret to Super Human STRENGTH
+            </p>
+            <p class="channel-name">
+                ThenX
+            </p>
+            <p class="channel-stats">
+                20M views &#183; 3 year ago
+            </p>
+        </div>
+    </div>
+    </div>
+
+    <div class="video-preview">
+    <div>
+        <img class="thumbnail" src="thumbnails/thumbnail-10.webp">
+    </div>
+    <div class="video-info">
+        <div class="profile-pic-block">
+            <img class="profile-pic" src="channels/channel-10.jpeg">
+        </div>
+        <div class="video-info-block">
+            <p class="video-title">
+               How The World's Largest Cruise Ship Makes 30,000 Meals Every Day
+            </p>
+            <p class="channel-name">
+                Business Insider 
+            </p>
+            <p class="channel-stats">
+                14M views &#183; 1 year ago
+            </p>
+        </div>
+    </div>
+    </div>
+
+    <div class="video-preview">
+    <div>
+        <img class="thumbnail" src="thumbnails/thumbnail-11.webp">
+    </div>
+    <div class="video-info">
+        <div class="profile-pic-block">
+            <img class="profile-pic" src="channels/channel-11.jpeg">
+        </div>
+        <div class="video-info-block">
+            <p class="video-title">
+                Dubai's Crazy Underwater Train and Other Things #Only in Dubai
+            </p>
+            <p class="channel-name">
+                Destination Tips
+            </p>
+            <p class="channel-stats">
+                3M views &#183; 1 year ago 
+            </p>
+        </div>
+    </div>
+    </div>
+
+    <div class="video-preview">
+    <div>
+        <img class="thumbnail" src="thumbnails/thumbnail-12.webp">
+    </div>
+    <div class="video-info">
+        <div class="profile-pic-block">
+            <img class="profile-pic" src="channels/channel-12.jpeg">
+        </div>
+        <div class="video-info-block">
+            <p class="video-title">
+                What would happen if you didn't drink water? - Mia Nacamulli
+            </p>
+            <p class="channel-name">
+                TED-Ed
+            </p>
+            <p class="channel-stats">
+                12M views &#183; 5 years ago
+            </p>
+        </div>
+    </div>
+    </div>
+    </div>
+
+
+
+
+
+</body>
+
+</html>
